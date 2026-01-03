@@ -1,0 +1,42 @@
+===== GENERAL TRANSPORT REPORT =====
+
+Total transports: 21
+Total income: 8500.00
+
+-- Transport count per driver --
+Ivan Ivanov -> 1
+Ivan Ivanov -> 1
+Ivan Ivanov -> 1
+Ivan Ivanov -> 1
+Ivan Ivanov -> 2
+Ivan Ivanov -> 2
+Ivan Ivanov -> 2
+Ivan Ivanov -> 2
+Ivan Ivanov -> 2
+Ivan Ivanov -> 2
+Ivan Ivanov -> 1
+Ivan Ivanov -> 1
+Ivan Ivanov -> 1
+Ivan Ivanov -> 1
+Ivan Ivanov -> 1
+
+-- Income per driver --
+Ivan Ivanov -> 300.00
+Ivan Ivanov -> 300.00
+Ivan Ivanov -> 300.00
+Ivan Ivanov -> 300.00
+Ivan Ivanov -> 800.00
+Ivan Ivanov -> 800.00
+Ivan Ivanov -> 800.00
+Ivan Ivanov -> 800.00
+Ivan Ivanov -> 800.00
+Ivan Ivanov -> 800.00
+Ivan Ivanov -> 500.00
+Ivan Ivanov -> 500.00
+Ivan Ivanov -> 500.00
+Ivan Ivanov -> 500.00
+Ivan Ivanov -> 500.00
+
+Income for period [2025-12-02 - 2026-01-01]: 8500.00
+
+===== END OF REPORT =====
